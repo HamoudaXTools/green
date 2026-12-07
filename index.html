@@ -262,6 +262,47 @@ body.dark .field-icon{background:#203b29;color:#c6e6a6;border-color:#14231a}
 @media(max-width:900px){.field-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.field-photo{height:195px}}
 @media(max-width:560px){.field-cards{grid-template-columns:1fr;gap:17px}.field-photo{height:220px}.field-content{padding:22px 19px}.field-content h3{font-size:16px}.field-content p{font-size:13px}}
 
+
+.conference-details{max-width:980px;margin:0 auto 32px;padding:26px 30px;background:#fff;border:1px solid #e1eade;border-radius:24px;box-shadow:0 12px 32px #123b2a10}
+.conference-details p{margin:0 0 14px;line-height:2;color:#31503f;font-size:15px}
+.conference-details p:last-child{margin-bottom:0}
+.conference-sessions{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:18px}
+.conference-session{background:#f4faf0;border:1px solid #dcebd2;border-radius:18px;padding:18px 20px}
+.conference-session h4{margin:0 0 8px;color:#123b2a;font-size:16px;font-weight:800;line-height:1.7}
+.conference-session p{margin:0;font-size:14px;line-height:1.9;color:#3c5b4a}
+body.dark .conference-details{background:#12241a;border-color:#25402f;box-shadow:0 12px 32px #0006}
+body.dark .conference-details p{color:#cfe3d6}
+body.dark .conference-session{background:#17291d;border-color:#294632}
+body.dark .conference-session h4{color:#e8f5e3}
+body.dark .conference-session p{color:#bcd3c4}
+@media(max-width:640px){.conference-details{padding:20px 17px;border-radius:20px}.conference-details p{font-size:14px;line-height:1.9}}
+
+.goals-block{max-width:1040px;margin:40px auto 0;padding:30px 34px;background:#fff;border:1px solid #e1eade;border-radius:24px;box-shadow:0 12px 32px #123b2a10}
+.goals-block h3{margin:0;color:#103b2b;font-size:clamp(20px,2.4vw,27px);font-weight:900;text-align:center}
+.goals-list{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 30px}
+.goals-list li{display:flex;gap:12px;align-items:flex-start;line-height:1.9;color:#31503f;font-size:15px}
+.goals-list .num{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:#eaf5e2;color:#1d6742;font-weight:800;display:grid;place-items:center;font-size:13px;margin-top:4px}
+body.dark .goals-block{background:#12241a;border-color:#25402f;box-shadow:0 12px 32px #0006}
+body.dark .goals-block h3{color:#e8f5e3}
+body.dark .goals-list li{color:#cfe3d6}
+body.dark .goals-list .num{background:#1d3a29;color:#b6df72}
+@media(max-width:760px){.goals-block{padding:22px 18px;border-radius:20px}.goals-list{grid-template-columns:1fr;gap:10px}.goals-list li{font-size:14px}}
+
+.partners-section{padding:72px 0;background:linear-gradient(180deg,#fbfdf9,#f0f7ed);border-top:1px solid #e3eddf}
+.partners-section .section-head{max-width:880px;margin:0 auto 30px;text-align:center}
+.partners-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;max-width:1000px;margin:0 auto;justify-items:center}
+.partner-card{width:100%;max-width:360px;background:#fff;border:1px solid #e1eade;border-radius:22px;padding:26px 22px;text-align:center;box-shadow:0 12px 30px #123b2a12;display:flex;flex-direction:column;align-items:center}
+.partner-logo{width:150px;height:150px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:#f7fbf4;border:1px solid #e1eade;margin-bottom:14px}
+.partner-logo img{width:100%;height:100%;object-fit:contain}
+.partner-card h3{margin:0;color:#103b2b;font-size:18px;font-weight:900}
+.partner-en{color:#6b8a76;font-size:12px;letter-spacing:.4px;font-weight:700;margin-top:2px}
+.partner-card p{margin:10px 0 0;color:#4a6a58;font-size:14px;line-height:1.9}
+body.dark .partners-section{background:linear-gradient(180deg,#0e1d14,#12241a);border-top-color:#25402f}
+body.dark .partner-card{background:#152a1c;border-color:#294632;box-shadow:0 12px 30px #0006}
+body.dark .partner-card h3{color:#e8f5e3}
+body.dark .partner-card p{color:#bcd3c4}
+body.dark .partner-logo{background:#1b3323;border-color:#2f4c39}
+@media(max-width:640px){.partners-section{padding:48px 0}.partners-grid{grid-template-columns:1fr;max-width:420px}.partner-logo{width:130px;height:130px}}
 </style>
 
 <style id="conference-gallery-styles">
@@ -295,6 +336,10 @@ body.dark .field-icon{background:#203b29;color:#c6e6a6;border-color:#14231a}
 @media(max-width:900px){.conference-gallery{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}.conference-photo,.conference-photo.conference-photo-wide{height:185px}}
 @media(max-width:600px){.conference-section{padding:48px 0}.conference-intro{padding:19px 16px;margin-bottom:20px}.conference-gallery{grid-template-columns:1fr;max-width:460px;gap:13px}.conference-photo,.conference-photo.conference-photo-wide{height:205px}}
 body.dark .conference-photo{border-color:#294632;background:#17291d;box-shadow:0 8px 22px #0005}
+
+@media(min-width:901px){.conference-gallery{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1040px}.conference-photo,.conference-photo.conference-photo-wide{height:300px}}
+
+.conference-photo-poster img{object-fit:contain;background:#0d2418}
 </style>
 
 
@@ -350,7 +395,7 @@ body.dark .foot,body.dark footer{color:#e4efe5!important}
 <a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
 <div class="topline"></div>
 <div class="site-utility"><div class="wrap utility-inner"><div class="utility-social"><a href="https://www.facebook.com/share/1CKoi6rbV2/" target="_blank" rel="noopener" aria-label="فيسبوك">f</a><a href="https://wa.me/201112642266" target="_blank" rel="noopener" aria-label="واتساب">◉</a><span>معًا من أجل بيئة أكثر خضرة واستدامة</span></div><div class="utility-contact"><a href="mailto:Greenfootprint2045@gmail.com">✉ Greenfootprint2045@gmail.com</a><a href="https://wa.me/201112642266" target="_blank" rel="noopener">☎ 01112642266</a></div></div></div>
-<header><div class="wrap nav"><a class="brand" href="#home"><img src="assets/logo.jpg" alt="شعار مؤسسة بصمتك خضراء"><span>مؤسسة بصمتك خضراء<small>لحماية البيئة</small></span></a><nav class="links" id="mainLinks"><a href="#home">الرئيسية</a><a href="#about">عن المؤسسة</a><a href="#programs">مجالات العمل</a><a href="#conference">المؤتمر المصري</a><a href="#human">الأنشطة الإنسانية</a><a href="#leadership">القيادات</a><a href="#participate">كيف نشارك؟</a><a href="#vision">رؤيتنا</a><a href="#contact">تواصل معنا</a></nav><div class="nav-actions"><a class="btn" href="#contact">شاركنا الأثر <span>←</span></a><button class="theme-btn" id="themeBtn" type="button" aria-label="تفعيل الوضع الداكن" title="تغيير المظهر">🌙</button><button class="menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false">☰</button></div></div></header>
+<header><div class="wrap nav"><a class="brand" href="#home"><img src="assets/logo.jpg" alt="شعار مؤسسة بصمتك خضراء"><span>مؤسسة بصمتك خضراء<small>لحماية البيئة</small></span></a><nav class="links" id="mainLinks"><a href="#home">الرئيسية</a><a href="#about">عن المؤسسة</a><a href="#programs">مجالات العمل</a><a href="#conference">المؤتمر المصري</a><a href="#human">الأنشطة الإنسانية</a><a href="#leadership">القيادات</a><a href="#partners">شركاء النجاح</a><a href="#participate">كيف نشارك؟</a><a href="#vision">رؤيتنا</a><a href="#contact">تواصل معنا</a></nav><div class="nav-actions"><a class="btn" href="#contact">شاركنا الأثر <span>←</span></a><button class="theme-btn" id="themeBtn" type="button" aria-label="تفعيل الوضع الداكن" title="تغيير المظهر">🌙</button><button class="menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false">☰</button></div></div></header>
 
 
 <main id="main-content">
@@ -418,7 +463,24 @@ body.dark .foot,body.dark footer{color:#e4efe5!important}
 <article class="card field-card"><div class="field-photo"><img src="assets/field-solar-energy.jpg" alt="مشروعات ومبادرات خضراء تدعم الاستدامة" loading="lazy"><span class="field-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v3m0 14v3M4.9 4.9 7 7m10 10 2.1 2.1M2 12h3m14 0h3M4.9 19.1 7 17m10-10 2.1-2.1M12 8v4l3 2"/></svg></span></div><div class="field-content"><span class="field-number">06 / الطاقة والاستدامة</span><h3>الطاقة النظيفة وكفاءة الاستخدام</h3><p>نعمل على رفع الوعي بأهمية ترشيد استهلاك الكهرباء والطاقة، والتعريف بمبادئ كفاءة الاستخدام والحلول النظيفة والمتجددة. ويشمل ذلك تشجيع الممارسات اليومية التي تقلل الاستهلاك غير الضروري، والتعريف بالطاقة الشمسية وغيرها من البدائل المناسبة، وربط مفهوم الطاقة المستدامة بحماية الموارد وتقليل الانبعاثات وتحسين جودة الحياة.</p></div></article>
 <article class="card field-card"><div class="field-photo"><img src="assets/field-sustainable-farming.jpg" alt="مبادرات زراعة ورعاية النباتات والمساحات الخضراء" loading="lazy"><span class="field-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V9l7-5 7 5v11M9 20v-6h6v6M8 10h.01M16 10h.01"/></svg></span></div><div class="field-content"><span class="field-number">07 / الغذاء والأرض</span><h3>الزراعة المستدامة والأمن الغذائي</h3><p>ندعم نشر الوعي بالممارسات الزراعية التي تحافظ على التربة والمياه وتقلل الهدر، مثل زراعة النباتات الملائمة للبيئة المحلية، والاستفادة من المساحات الصغيرة، وإعادة استخدام المخلفات العضوية في إنتاج السماد عند توافر الظروف المناسبة. كما نسلط الضوء على أهمية الغذاء المستدام وتقليل الفاقد واحترام الموارد التي تدخل في إنتاجه.</p></div></article>
 <article class="card field-card"><div class="field-photo"><img src="assets/field-biodiversity.jpg" alt="جهود مجتمعية للحفاظ على الطبيعة والتنوع الحيوي" loading="lazy"><span class="field-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.5-8 11-8 11Z"/><path d="M12 17v-6m0 2-3-2m3 4 3-2"/></svg></span></div><div class="field-content"><span class="field-number">08 / الطبيعة والتنوع</span><h3>حماية التنوع البيولوجي والموائل الطبيعية</h3><p>نهتم بالتعريف بأهمية حماية النباتات والحيوانات والموائل الطبيعية التي تحفظ التوازن البيئي، ونشجع السلوك المسؤول تجاه الحدائق والمناطق المفتوحة والشواطئ والمجاري المائية. كما نعمل على نشر الوعي بمخاطر التلوث والتعدي على المواطن الطبيعية، ودعم المبادرات المجتمعية التي تحافظ على الكائنات الحية وتدعم استعادة النظم البيئية.</p></div></article>
-</div></div></section>
+</div><div class="goals-block">
+<h3>أهداف ومجالات عمل المؤسسة</h3>
+<ul class="goals-list">
+<li><span class="num">١</span><span>ترسيخ مفهوم سلامة البيئة والحفاظ عليها.</span></li>
+<li><span class="num">٢</span><span>تنظيم رحلات دراسية وسياحية بيئية استكشافية.</span></li>
+<li><span class="num">٣</span><span>القيام بحملات التشجير والتزيين للشوارع والميادين.</span></li>
+<li><span class="num">٤</span><span>تطوير النوادي ومراكز الشباب لتكون أكثر استدامة.</span></li>
+<li><span class="num">٥</span><span>تنظيم حملات ودورات في المجال البيئي والثقافي.</span></li>
+<li><span class="num">٦</span><span>تشجيع ترشيد الطاقة واستخدام البدائل.</span></li>
+<li><span class="num">٧</span><span>ترشيد استغلال المياه ونشر ثقافة الحفاظ عليها.</span></li>
+<li><span class="num">٨</span><span>المشاركة في المهرجانات والملتقيات والمعارض الثقافية.</span></li>
+<li><span class="num">٩</span><span>إعداد وتنظيم ندوات ومحاضرات بيئية.</span></li>
+<li><span class="num">١٠</span><span>نشر السلوك البيئي عبر شبكات التواصل الاجتماعي.</span></li>
+<li><span class="num">١١</span><span>القيام بحملات تطوعية للحد من ظاهرة التصحر الناتجة عن زحف الرمال.</span></li>
+<li><span class="num">١٢</span><span>حملات تنظيف الشواطئ.</span></li>
+</ul>
+</div>
+</div></section>
 <section class="people-gallery" aria-label="صور أنشطة ومبادرات المؤسسة"><div class="wrap"><div class="section-head"><span class="kicker">من أرض الواقع</span><h2>بصمتنا تظهر في مشاركة الناس</h2><p>أطفال وشباب ومتطوعون يعملون معًا من أجل بيئة أنظف ومجتمع أكثر وعيًا.</p></div><div class="people-grid">
 <figure><img src="assets/volunteers-planting.jpg" alt="أطفال ومتطوعون يزرعون الأشجار" loading="lazy"><figcaption>معًا نزرع مستقبلًا أخضر</figcaption></figure>
 <figure><img src="assets/river-cleanup.jpg" alt="متطوعون ينظفون المساحات العامة" loading="lazy"><figcaption>حملات النظافة وحماية الطبيعة</figcaption></figure>
@@ -439,22 +501,32 @@ body.dark .foot,body.dark footer{color:#e4efe5!important}
       <p>تحت هذا الشعار تأتي رسالة المؤتمر: المعرفة والوعي مسؤولية مشتركة، وحماية البيئة تبدأ بفهم المخاطر والعمل من أجل مستقبل أكثر أمانًا.</p>
       <strong>بالتعاون مع اتحاد طلاب تحيا مصر</strong>
     </div>
+    <div class="conference-details">
+      <p>ضمن مبادرة "وقاية نووية" وتحت شعار "جيل يواجه الحروب بالوعي لا بالسلاح"، تم تدشين النسخة الأولى من المؤتمر المصري للتوعية بمخاطر الحروب النووية على البيئة، الذي أقيم بالمركز الأوليمبي بالمعادي.</p>
+      <p>أناب الدكتور أشرف صبحي وزير الشباب والرياضة، اللواء إسماعيل الفار مساعد أول الوزير لشئون الشباب والعلاقات الحكومية، لحضور تدشين المؤتمر. وحضر الفعالية الدكتور خالد مسعود رئيس قطاع الشباب، ومنال جمال مستشار وزير الشباب والرياضة لتمكين الشباب، والدكتور محمد والي مفكر سياسي، ومصطفى قطامش رئيس اتحاد طلاب تحيا مصر، ونخبة من القيادات والمسؤولين والشخصيات العامة الداعمة لقضايا التغيرات المناخية والاستدامة.</p>
+      <div class="conference-sessions">
+        <div class="conference-session">
+          <h4>الجلسة الأولى: «من الرصد إلى الوقاية… مسارات العلم لحماية البيئة»</h4>
+          <p>أدارها الإعلامي الدكتور حسين حسني، بمشاركة الدكتور علي عبد النبي نائب رئيس هيئة الطاقة النووية، والدكتور محمد حسين قرني رئيس الإدارة المركزية للمحطات والأجهزة بهيئة الأرصاد الجوية، والدكتور محمد عبد الغني عميد معهد البحوث الفيزيقية بمركز البحوث القومية.</p>
+        </div>
+        <div class="conference-session">
+          <h4>الجلسة الثانية: «تنسيق الجهود المحلية لدعم الاستدامة البيئية والتنمية الزراعية»</h4>
+          <p>أدارتها هايدي رمضان، بمشاركة النائب عادل عامر عضو لجنة الزراعة والري بمجلس النواب، والدكتور هشام الحديدي رئيس مجلس إدارة شركة العاصمة التكنولوجية للتصنيع، وأسماء عرفات رئيس مجلس أمناء مؤسسة بصمتك خضراء لحماية البيئة ورئيس لجنة الاستدامة والتحول الأخضر المركزية ومؤسس مبادرة وقاية نووية.</p>
+        </div>
+      </div>
+    </div>
     <div class="conference-gallery" aria-label="صور من المؤتمر">
       <a class="conference-photo conference-photo-wide" href="assets/conference-audience.jpg" target="_blank" rel="noopener">
         <img src="assets/conference-audience.jpg" alt="جانب من حضور المؤتمر المصري للتوعية بمخاطر الحروب النووية على البيئة" loading="lazy">
-        <span>حضور ومشاركة فعاليات المؤتمر</span>
       </a>
       <a class="conference-photo" href="assets/conference-speaker.jpg" target="_blank" rel="noopener">
         <img src="assets/conference-speaker.jpg" alt="إحدى المتحدثات أثناء إلقاء كلمتها في المؤتمر" loading="lazy">
-        <span>كلمات التوعية ورسائل المؤتمر</span>
       </a>
       <a class="conference-photo" href="assets/conference-panel.jpg" target="_blank" rel="noopener">
         <img src="assets/conference-panel.jpg" alt="صورة جماعية للمشاركين والمنظمين على منصة المؤتمر" loading="lazy">
-        <span>المشاركون والمنظمون</span>
       </a>
-      <a class="conference-photo conference-photo-wide" href="assets/conference-ministry-post.jpg" target="_blank" rel="noopener">
+      <a class="conference-photo conference-photo-wide conference-photo-poster" href="assets/conference-ministry-post.jpg" target="_blank" rel="noopener">
         <img src="assets/conference-ministry-post.jpg" alt="منشور وزارة الشباب والرياضة عن مبادرة الوقاية النووية تحت شعار جيل يواجه الحروب بالوعي لا بالسلاح" loading="lazy">
-        <span>توثيق المبادرة عبر وزارة الشباب والرياضة</span>
       </a>
     </div>
   </div>
@@ -463,6 +535,8 @@ body.dark .foot,body.dark footer{color:#e4efe5!important}
 <section class="human-section" id="human"><div class="wrap"><div class="section-head"><span class="kicker">الإنسان أولًا</span><h2>الأنشطة الإنسانية والتنمية المجتمعية</h2><p>نؤمن أن التنمية الحقيقية تبدأ بالإنسان؛ لذلك نعمل على مسارات متنوعة تدعم الأسرة والتعليم والصحة والتمكين، وتفتح المجال أمام الجميع للمشاركة وصناعة أثر إيجابي ومستدام.</p></div><div class="human-grid"><article class="human-card human-card-v2"><div class="human-card-top"><span class="human-icon-v2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/><path d="M3 13h5l2 3 3-6 2 3h6"/></svg></span><span class="human-number">01</span></div><span class="human-tag-v2">التكافل والحماية الاجتماعية</span><h3>مساندة الأسر الأولى بالرعاية</h3><p>تعمل المبادرة على مساندة الأسر الأكثر احتياجًا من خلال تنظيم حملات لتوفير السلال الغذائية والملابس والبطاطين والمستلزمات الأساسية، وفق آلية واضحة تحفظ كرامة المستفيدين وخصوصيتهم. ويجري التنسيق مع المتطوعين والجهات المعنية لتحديد الاحتياجات الفعلية وتوجيه الدعم إلى مستحقيه، مع تشجيع المشاركة المجتمعية المستمرة بدلًا من الاكتفاء بالمساعدات الموسمية.</p><div class="human-card-foot"><span>مبادرات مجتمعية</span><span class="human-arrow">←</span></div></article><article class="human-card human-card-v2"><div class="human-card-top"><span class="human-icon-v2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14"/><path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H12v18H5.5A2.5 2.5 0 0 0 3 23.5z"/><path d="M21 5.5A2.5 2.5 0 0 0 18.5 3H12v18h6.5a2.5 2.5 0 0 1 2.5 2.5z"/></svg></span><span class="human-number">02</span></div><span class="human-tag-v2">التعلم حق وفرصة للمستقبل</span><h3>التعليم ومحو الأمية</h3><p>نؤمن أن إتاحة المعرفة تفتح أبوابًا أوسع أمام الأفراد والأسر. لذلك يشمل هذا المجال دعم الطلاب بالأدوات المدرسية، وتنظيم مجموعات للمراجعة والقراءة، والمساهمة في مبادرات محو الأمية والتعلم الرقمي للكبار. كما يمكن تنفيذ لقاءات مبسطة لتنمية مهارات البحث والتعامل الآمن مع التكنولوجيا، بالتعاون مع معلمين ومتخصصين ومتطوعين مؤهلين.</p><div class="human-card-foot"><span>مبادرات مجتمعية</span><span class="human-arrow">←</span></div></article><article class="human-card human-card-v2"><div class="human-card-top"><span class="human-icon-v2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.9-8.6a5.5 5.5 0 0 0-.1-7.8Z"/><path d="M3 12h4l2-3 3 6 2-3h7"/></svg></span><span class="human-number">03</span></div><span class="human-tag-v2">وعي صحي لحياة أكثر أمانًا</span><h3>التوعية الصحية</h3><p>تهدف الأنشطة الصحية إلى نشر المعرفة الصحيحة حول الوقاية والعادات اليومية السليمة، من خلال ندوات وحملات توعوية وأيام للتثقيف الصحي بالتعاون مع أطباء وجهات طبية مرخصة. وتركز المبادرات على موضوعات مثل النظافة الشخصية، والتغذية المتوازنة، وصحة الأسرة، وأهمية الفحص المبكر. وتقتصر مشاركة المؤسسة على التوعية والتنسيق والإحالة إلى المختصين دون تقديم تشخيص أو علاج.</p><div class="human-card-foot"><span>مبادرات مجتمعية</span><span class="human-arrow">←</span></div></article><article class="human-card human-card-v2"><div class="human-card-top"><span class="human-icon-v2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="human-number">04</span></div><span class="human-tag-v2">فرص عادلة ومشاركة فاعلة</span><h3>تمكين المرأة</h3><p>يسعى البرنامج إلى دعم مشاركة المرأة في التنمية والحياة العامة عبر ورش عملية لتنمية المهارات الشخصية والمهنية، ولقاءات للتعريف بالفرص المتاحة، ومساندة صاحبات الأفكار والمشروعات الصغيرة في الوصول إلى التدريب والإرشاد. كما يشجع البرنامج مشاركة المرأة في المبادرات التطوعية والبيئية وصناعة القرار المجتمعي، بما يعزز الاستقلال الاقتصادي والثقة والقدرة على إحداث أثر مستدام.</p><div class="human-card-foot"><span>مبادرات مجتمعية</span><span class="human-arrow">←</span></div></article><article class="human-card human-card-v2"><div class="human-card-top"><span class="human-icon-v2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 10 10-5 10 5-10 5z"/><path d="M6 12v5c4 3 8 3 12 0v-5"/><path d="M22 10v6"/></svg></span><span class="human-number">05</span></div><span class="human-tag-v2">شباب يمتلك المهارة والمبادرة</span><h3>دعم الشباب وبناء القدرات</h3><p>يمنح هذا المسار الشباب مساحة للتعلم والمشاركة وتحويل الأفكار إلى مبادرات قابلة للتنفيذ. ويتضمن تدريبات في المهارات الرقمية والقيادة والعمل الجماعي والتواصل وإدارة المبادرات، إلى جانب فرص للتطوع واكتساب الخبرة الميدانية. كما يشجع الشباب على ابتكار حلول لقضايا مجتمعاتهم، والمشاركة في حملات التوعية وحماية البيئة، مع إتاحة فرص للتوجيه والتعلم من أصحاب الخبرة.</p><div class="human-card-foot"><span>مبادرات مجتمعية</span><span class="human-arrow">←</span></div></article><article class="human-card human-card-v2"><div class="human-card-top"><span class="human-icon-v2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/><path d="M9 3 8 1M15 3l1-2"/></svg></span><span class="human-number">06</span></div><span class="human-tag-v2">بيئة آمنة لنمو الطفل واكتشاف مواهبه</span><h3>رعاية الطفل والنشء</h3><p>تركز المبادرات الموجهة للأطفال والنشء على توفير أنشطة تعليمية وثقافية وترفيهية آمنة تساعدهم على اكتشاف مواهبهم وتنمية قدراتهم والعمل بروح الفريق. وتشمل الفعاليات أنشطة للرسم والقراءة والعلوم المبسطة والتوعية البيئية والسلوك الإيجابي، مع الالتزام بإجراءات حماية الطفل ومراعاة أعمار المشاركين واحتياجاتهم، وبالتعاون مع أولياء الأمور والمتخصصين والجهات المعنية.</p><div class="human-card-foot"><span>مبادرات مجتمعية</span><span class="human-arrow">←</span></div></article><article class="human-card human-card-v2"><div class="human-card-top"><span class="human-icon-v2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 8 2-2a5 5 0 0 1 7 7l-6 6a4 4 0 0 1-6 0l-6-6a5 5 0 0 1 7-7z"/><path d="m8 12 2-2 4 4 2-2 3 3"/></svg></span><span class="human-number">07</span></div><span class="human-tag-v2">تقدير الخبرة وتعزيز الترابط بين الأجيال</span><h3>دعم كبار السن</h3><p>تهدف الأنشطة إلى الحد من العزلة الاجتماعية وتعزيز شعور كبار السن بالتقدير والانتماء، من خلال الزيارات واللقاءات المجتمعية والأنشطة الثقافية والترفيهية المناسبة. كما يمكن تنظيم مبادرات لمساعدتهم في التعرف على الخدمات المتاحة أو استخدام الوسائل الرقمية الأساسية، بالتنسيق مع الجهات المختصة. وتُنفذ جميع الأنشطة باحترام كامل للخصوصية والاستقلالية واحتياجات كل شخص.</p><div class="human-card-foot"><span>مبادرات مجتمعية</span><span class="human-arrow">←</span></div></article><article class="human-card human-card-v2"><div class="human-card-top"><span class="human-icon-v2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M4 8h16M12 8l-2 6 4 2 2 5M10 14l-4 6"/></svg></span><span class="human-number">08</span></div><span class="human-tag-v2">مجتمع يتيح المشاركة للجميع</span><h3>دمج الأشخاص ذوي الإعاقة</h3><p>نعمل على تعزيز مبدأ تكافؤ الفرص وإزالة الحواجز التي قد تمنع الأشخاص ذوي الإعاقة من المشاركة الكاملة في الأنشطة المجتمعية. ويشمل ذلك مراعاة سهولة الوصول في الفعاليات، وتوفير المعلومات بصيغ واضحة ومناسبة قدر الإمكان، وإشراك الأشخاص ذوي الإعاقة في تصميم المبادرات وتقييمها. فالدمج الحقيقي لا يقتصر على الحضور، بل يقوم على المشاركة الفاعلة واحترام الاختلاف.</p><div class="human-card-foot"><span>مبادرات مجتمعية</span><span class="human-arrow">←</span></div></article><article class="human-card human-card-v2"><div class="human-card-top"><span class="human-icon-v2"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"/></svg></span><span class="human-number">09</span></div><span class="human-tag-v2">مهارات عملية تقرّبك من فرص العمل</span><h3>التدريب المهني والتشغيل</h3><p>يساعد هذا المسار المشاركين على اكتساب مهارات عملية تتوافق مع احتياجات سوق العمل، من خلال ورش تعريفية وتدريبات مهنية ومهارات إعداد السيرة الذاتية والاستعداد للمقابلات. وتسعى المؤسسة إلى بناء جسور تعاون مع مراكز التدريب وأصحاب الأعمال والجهات المعتمدة لإتاحة فرص للتدريب والتوجيه وربط المتدربين بالفرص المناسبة عند توافرها، دون تقديم وعود توظيف غير مضمونة.</p><div class="human-card-foot"><span>مبادرات مجتمعية</span><span class="human-arrow">←</span></div></article></div></div></section>
 
 <section class="team-section" id="leadership"><div class="wrap"><div class="section-head"><span class="kicker">القيادة والإدارة</span><h2>مجلس الأمناء والقيادات</h2><p>فريق العمل والقيادات المسؤولة عن دعم رسالة المؤسسة ومبادراتها.</p></div><div class="team-grid" id="publicTeam"><div class="team-empty">جاري تحميل بيانات القيادات…</div></div></div></section>
+<section class="partners-section" id="partners"><div class="wrap"><div class="section-head"><span class="kicker">شركاء النجاح</span><h2>شركاء النجاح</h2><p>نفتح آفاق التعاون مع الأفراد والجهات والمؤسسات التي تشاركنا الإيمان بأهمية بناء مجتمع أكثر وعيًا وحرصًا على البيئة؛ لأن حماية البيئة مسؤولية مشتركة تتحول إلى أثر حقيقي عندما تتعاون الجهود وتتكامل الأدوار.</p></div><div class="partners-grid"><article class="partner-card"><div class="partner-logo"><img src="assets/partners-tahya-misr.jpg" alt="شعار اتحاد طلاب تحيا مصر" loading="lazy"></div><h3>اتحاد طلاب تحيا مصر</h3><span class="partner-en">Tahya Misr Student Union</span><p>بالتعاون في تدشين النسخة الأولى من المؤتمر المصري للتوعية بمخاطر الحروب النووية على البيئة، ضمن مبادرة «وقاية نووية» تحت شعار «جيل يواجه الحروب بالوعي لا بالسلاح».</p></article></div></div></section>
+
 <section id="participate"><div class="wrap"><div class="section-head"><span class="kicker">كن جزءًا من التغيير</span><h2>كل بصمة خضراء تبدأ بخطوة</h2><p>يمكن للجميع المساهمة في حماية البيئة من خلال ممارسات يومية ومشاركة مجتمعية واعية.</p></div><div class="steps"><article class="step"><div class="step-no">١</div><h3>ابدأ من محيطك</h3><p>حافظ على النظافة، وقلّل استخدام المواد أحادية الاستعمال، واهتم بالمساحات الخضراء حولك.</p></article><article class="step"><div class="step-no">٢</div><h3>شارك المعرفة</h3><p>انشر السلوكيات البيئية الإيجابية، وشجّع أسرتك وأصدقاءك على حماية الموارد.</p></article><article class="step"><div class="step-no">٣</div><h3>كن صاحب مبادرة</h3><p>اقترح فكرة بيئية أو شارك في نشاط مجتمعي بالتنسيق مع القائمين على المؤسسة.</p></article></div></div></section>
 <section class="values-band" id="vision"><div class="wrap band-inner"><div><span class="eyebrow">رؤيتنا للمستقبل</span><h2>بيئة نظيفة… حياة أفضل</h2><p>نطمح إلى مجتمع يدرك قيمة الطبيعة، ويحافظ على موارده، ويشارك بإيجابية في حماية البيئة. لأن بصمتك اليوم هي مستقبل الأجيال القادمة.</p></div><a class="btn" href="#contact">تواصل معنا <span>←</span></a></div></section>
 <section id="contact"><div class="wrap"><div class="contact-box"><div><span class="kicker">تواصل معنا</span><h2>خلّي ليك بصمة خضراء</h2><p>يسعدنا اهتمامك بحماية البيئة ورغبتك في المشاركة أو تقديم فكرة لمبادرة بيئية.</p><div class="contact-note">يمكنكم التواصل مع المؤسسة عبر البريد الإلكتروني أو واتساب.</div></div><div class="contact-actions contact-brand-icons" aria-label="وسائل التواصل">
